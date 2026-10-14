@@ -4,10 +4,153 @@
   box-sizing: border-box;
 }
 
+body {
+  background-color: #aeb4b4;
+}
+
 .heading {
-    background-color: #a4a9ad;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100px;
+  background: linear-gradient(135deg, #17191a, #2b2e2f, #44484a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70px;
+  color: #fff;
+}
+
+.first-box {
+  background-color: #fff;
+  border: 2px solid #000;
+}
+
+.first-box h3 {
+  text-align: center;
+  font-style: italic;
+  font-size: 35px;
+}
+
+.form-data {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.input-size {
+  width: 75%;
+  margin-left: auto;
+  margin-right: 20px;
+  border-width: 1px;
+  border-style: double;
+  border-color: #000000;
+}
+
+.label {
+  font-weight: bold;
+  margin-left: 20px;
+}
+
+.payment-method {
+  margin-left: 20px;
+  margin-top: 30px;
+}
+
+.second-box {
+  background-color: #fff;
+  border: 2px solid #000;
+  margin-top: 50px;
+  padding-bottom: 50px;
+}
+
+.second-box .row {
+  min-height: 100px;
+  align-items: center;
+}
+
+.second-box h6 {
+  margin-left: 20px;
+}
+
+.button {
+  position: relative;
+  overflow: hidden;
+  border: none;
+  color: #fff;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  padding: 10px 20px;
+  font-weight: bold;
+  margin-right: 20px;
+  border-radius: 20px;
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: skewX(-20deg);
+  transition: 0.7s;
+}
+
+.button:hover::before {
+  left: 100%;
+}
+
+.third-box {
+  position: relative;
+  background-color: #fff;
+  border: 2px solid #000;
+  width: 97%;
+  min-height: 100px;
+  margin: 0 auto;
+  padding-top: 30px;
+  padding-bottom: 20px;
+}
+
+.input-size2 {
+  width: 70%;
+  margin-left: auto;
+  margin-right: 100px;
+  border-width: 1px;
+  border-style: double;
+  border-color: #000000;
+}
+
+.cancel-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  color: #b62626;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  color: #dc0606;
+}
+
+.fourth-box {
+  background-color: #fff;
+  border: 2px solid #000;
+  width: 100%;
+  min-height: 100px;
+  margin: 50px auto;
+  padding-bottom: 20px;
+}
+
+.fifth-box {
+  background-color: #fff;
+  border: 2px solid #000;
+  width: 50%;
+  min-height: 100px;
+  margin: 50px auto;
+  padding-bottom: 20px;
+  padding-top: 10px;
+}
+
+.fifth-box h2 {
+  text-align: center;
+  font-size: 30px;
 }
