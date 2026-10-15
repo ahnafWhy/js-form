@@ -73,33 +73,34 @@
         </div>
         <div class="row justify-content-center">
           <div class="col-12">
-            <div class="third-box">
-              ...
-              <div id="productContainer"></div>
-              <!-- <button class="cancel-btn">
-                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="24" fill="currentColor"
-                  class="bi bi-x-square-fill" viewBox="0 0 16 16">
-                  <path
-                    d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zm3.354 4.646L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 1 1 .708-.708" />
-                </svg>
-              </button>
-              <div class="form-data">
-                <label class="label" for="">Name:</label>
-                <input type="text" placeholder="" class="input-size2">
+            <div id="productContainer"></div>
+            <template id="productTemplate">
+              <div class="third-box">
+                <button type="button" class="cancel-btn">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="24" fill="currentColor"
+                    class="bi bi-x-square-fill" viewBox="0 0 16 16">
+                    <path
+                      d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zm3.354 4.646L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 1 1 .708-.708" />
+                  </svg>
+                </button>
+                <div class="form-data">
+                  <label class="label" for="">Name:</label>
+                  <input type="text" placeholder="" class="input-size2 product-name">
+                </div>
+                <div class="form-data">
+                  <label class="label" for="">Rate:</label>
+                  <input type="text" placeholder="" class="input-size2 product-rate">
+                </div>
+                <div class="form-data">
+                  <label class="label" for="">Quantity:</label>
+                  <input type="text" placeholder="" class="input-size2 product-quantity">
+                </div>
+                <div class="form-data">
+                  <label class="label" for="">Total:</label>
+                  <input type="text" placeholder="" class="input-size2 product-total" readonly>
+                </div>
               </div>
-              <div class="form-data">
-                <label class="label" for="">Rate:</label>
-                <input type="text" placeholder="" class="input-size2">
-              </div>
-              <div class="form-data">
-                <label class="label" for="">Quantity:</label>
-                <input type="text" placeholder="" class="input-size2">
-              </div>
-              <div class="form-data">
-                <label class="label" for="">Total:</label>
-                <input type="text" placeholder="" class="input-size2">
-              </div>-->
-            </div>
+            </template>
           </div>
         </div>
       </div>
@@ -111,19 +112,19 @@
       <div class="fourth-box">
         <div class="form-data">
           <label class="label" for="">Subtotal:</label>
-          <input type="text" placeholder="" class="input-size2">
+          <input type="text" placeholder="" class="input-size2 subtotal" readonly>
         </div>
         <div class="form-data">
           <label class="label" for="">Tax:</label>
-          <input type="text" placeholder="" class="input-size2">
+          <input type="number" placeholder="" class="input-size2 tax" min="0">
         </div>
         <div class="form-data">
           <label class="label" for="">Discount:</label>
-          <input type="text" placeholder="" class="input-size2">
+          <input type="text" placeholder="" class="input-size2 discount" min="0">
         </div>
         <div class="form-data">
           <label class="label" for="">Total:</label>
-          <input type="text" placeholder="" class="input-size2">
+          <input type="text" placeholder="" class="input-size2 final-total" readonly>
         </div>
       </div>
     </div>

@@ -57,11 +57,11 @@ body {
   background-color: #fff;
   border: 2px solid #000;
   margin-top: 50px;
-  padding-bottom: 50px;
+  padding-top: 20px;
+  padding-bottom: 20px;
 }
 
 .second-box .row {
-  min-height: 100px;
   align-items: center;
 }
 
@@ -77,8 +77,8 @@ body {
   background: linear-gradient(135deg, #141e30, #243b55);
   padding: 10px 20px;
   font-weight: bold;
-  margin-right: 20px;
   border-radius: 20px;
+  margin: 10px 20px;
 }
 
 .button::before {
@@ -103,7 +103,7 @@ body {
   border: 2px solid #000;
   width: 97%;
   min-height: 100px;
-  margin: 0 auto;
+  margin: 20px auto;
   padding-top: 30px;
   padding-bottom: 20px;
 }
